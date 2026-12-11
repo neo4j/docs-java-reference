@@ -7,10 +7,10 @@ permissions:
 on:
   pull_request:
     branches:
-      - "main"
-      - "dev"
-      - "5.x"
-      - "4.4"
+      - main
+      - dev
+      - 5.x
+      - '4.4'
 
 jobs:
 
