@@ -92,7 +92,7 @@ Authorization caching is enabled by default, so tags are cached alongside the re
 See link:{neo4j-docs-base-uri}/operations-manual/{page-version}/configuration/configuration-settings#config_dbms.security.auth_cache_ttl[Operations Manual -> `dbms.security.auth_cache_ttl`].
 
 Tags supplied by a plugin are only evaluated by auth or property rules when the plugin is also listed in `dbms.security.abac.authorization_providers` in the _neo4j.conf_ file.
-For configuration details, see link:{neo4j-docs-base-uri}/operations-manual/{page-version}/authentication-authorization/attribute-based-access-control[Operations Manual -> Attribute-based access control].
+For configuration details, see link:{neo4j-docs-base-uri}/operations-manual/{page-version}/configuration/configuration-settings#config_dbms.security.abac.authorization_providers[Operations Manual -> `dbms.security.abac.authorization_providers`].
 
 
 [[extending-neo4j-simplified-combined-plugin]]
